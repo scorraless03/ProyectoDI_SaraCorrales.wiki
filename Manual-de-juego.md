@@ -27,4 +27,7 @@ En los dos casos cuando la bola disparada se coloca o desparece se coloca una nu
 ![Pantalla del juego emplezado](https://github.com/scorraless03/ProyectoDI_SaraCorrales/blob/master/src/ImagenesWiki/PJuegoE.png)
 
 
+Una vez lleguemos a conseguir 15 puntos podremos ver la pantalla de fin del juego donde nos indica que el juego ha acabado y la puntuación que se ha conseguido.
+
+![Pantalla fin del juego](https://github.com/scorraless03/ProyectoDI_SaraCorrales/blob/master/src/ImagenesWiki/PFin.png)
 
