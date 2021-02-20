@@ -1,4 +1,4 @@
-[Puzzle Bubble](https://github.com/scorraless03/ProyectoDI_SaraCorrales/wiki/Puzzle-Bubble:-Sara-Corrales-Santos)
+[Puzzle Bubble](https://github.com/scorraless03/ProyectoDI_SaraCorrales/wiki)
 
 [Manual de juego](https://github.com/scorraless03/ProyectoDI_SaraCorrales/wiki/Manual-de-juego)
 
